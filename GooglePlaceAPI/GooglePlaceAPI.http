@@ -1,0 +1,6 @@
+@GooglePlaceAPI_HostAddress = http://localhost:5282
+
+GET {{GooglePlaceAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
